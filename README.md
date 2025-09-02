@@ -20,4 +20,9 @@ BATCH - AG14
 
 
 
-OUTPT:
+OUTPUT:
+
+
+
+
+![Image](https://github.com/user-attachments/assets/3f23e3e6-8e3d-4d28-9d30-23935c6ac916)
